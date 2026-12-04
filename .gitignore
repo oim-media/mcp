@@ -1,0 +1,5 @@
+mcp-publisher
+mcp-publisher.exe
+*.tar.gz
+*.sigstore.json
+.DS_Store

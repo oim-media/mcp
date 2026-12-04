@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.oim-media/mcp",
+  "title": "OIM",
+  "description": "Design multilingual interactive .oim images, animations, and signed exports from AI agents.",
+  "version": "1.0.0",
+  "websiteUrl": "https://oim.media/docs/api/mcp",
+  "repository": {
+    "url": "https://github.com/oim-media/mcp",
+    "source": "github",
+    "id": "1483930831"
+  },
+  "icons": [
+    {
+      "src": "https://oim.media/favicon.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    },
+    {
+      "src": "https://oim.media/icon-oim.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.oim.media/mcp"
+    }
+  ]
+}
