@@ -34,7 +34,9 @@ Add `.vscode/mcp.json` in your workspace (or open the Command Palette -> `MCP: A
 
 ### Claude.ai / Claude Desktop
 
-Add `https://mcp.oim.media/mcp` as a custom remote MCP connector in **Settings -> Connectors**.
+OIM is listed in Claude's connector directory: search for **OIM** in **Settings -> Connectors** and add it, then sign in when prompted.
+
+You can also add `https://mcp.oim.media/mcp` as a custom connector.
 
 ### Cursor
 
