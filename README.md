@@ -64,13 +64,14 @@ agy plugin install https://github.com/oim-media/antigravity-plugin
 
 | Group | Tools | Purpose |
 | --- | --- | --- |
-| Projects & Pages | `oim_list_projects`, `oim_create_project`, `oim_add_page`, `oim_add_pages`, `oim_list_pages`, `oim_select_page`, `oim_rename_page`, `oim_delete_page`, `oim_set_languages` | Find existing projects, create projects, manage pages, and declare multilingual locales |
+| Projects & Pages | `oim_create_project`, `oim_add_page`, `oim_add_pages`, `oim_list_pages`, `oim_select_page`, `oim_rename_page`, `oim_delete_page`, `oim_set_languages` | Create projects, manage pages, and declare multilingual locales |
 | Canvas | `oim_set_canvas_size`, `oim_set_canvas_background`, `oim_set_canvas_texture`, `oim_apply_theme`, `oim_clear_canvas` | Configure canvas dimensions, background, texture, and color palettes |
-| Layers | `oim_create_shape`, `oim_create_artistic_text`, `oim_create_vector_lettering`, `oim_create_card`, `oim_create_mask`, `oim_update_shape`, `oim_batch_design`, `oim_auto_layout`, `oim_ungroup_layers` | Add, group, mask, lay out, and batch-update layers and text |
+| Layers | `oim_create_shape`, `oim_create_artistic_text`, `oim_create_card`, `oim_create_mask`, `oim_update_shape`, `oim_batch_design`, `oim_auto_layout`, `oim_ungroup_layers` | Add, group, mask, lay out, and batch-update layers and text |
 | Components | `oim_list_components`, `oim_insert_component`, `oim_convert_group_to_component` | Reuse saved buttons, cards, and logo lockups from your library, or save a group as a new component |
 | Images & Icons | `oim_upload_media`, `oim_request_upload`, `oim_search_elements`, `oim_search_icons`, `oim_crop_layer`, `oim_apply_filter` | Upload images by URL or file, search stock photos, stickers, and vector icons, crop, and filter |
-| Motion | `oim_set_animation`, `oim_configure_scene_loop` | Configure animations, presets, and looping parallax scenes |
-| Reading & Reference | `oim_get_canvas_summary`, `oim_inspect_layers`, `oim_design_guide`, `oim_list_fonts` | Inspect canvas state, consult OIM design guidance, and list available fonts |
+| Fonts | `oim_create_font`, `oim_list_fonts`, `oim_create_vector_lettering` | Design an original font, list available fonts, and turn text into fixed outlines |
+| Motion | `oim_set_animation`, `oim_configure_scene_loop`, `oim_set_states` | Configure animations, presets, looping parallax scenes, and page states (experimental) |
+| Reading & Reference | `oim_get_canvas_summary`, `oim_inspect_layers`, `oim_design_guide` | Inspect canvas state and consult OIM design guidance |
 | Output | `oim_preview`, `oim_export`, `oim_export_status`, `oim_release_canvas` | Render previews, export signed `.oim` files, and hand the canvas back to the editor |
 
 ## Recommended Workflow
@@ -83,6 +84,8 @@ agy plugin install https://github.com/oim-media/antigravity-plugin
 
 ## Tips
 
+- **Existing projects**: Agents cannot see the list of your projects. To work on one you already have, open it in the editor, copy its id from **Settings → Connections**, and give it to the agent.
+- **Previews and exports**: `oim_preview` and `oim_export` run in your own editor. Keep [studio.oim.media](https://studio.oim.media) open and signed in.
 - **Languages**: The first project language is the primary one. Put every translation in a text layer's `content`, e.g. `{ "en": "Hello", "es": "Hola" }`.
 - **Units**: Opacities range from `0` to `100`, never `0` to `1`. On canvases of 1080 px or more, keep text at 24 px or larger.
 - **Fonts**: Any Google Fonts family works by name. `oim_list_fonts` adds your own uploads and the OIM catalog.
